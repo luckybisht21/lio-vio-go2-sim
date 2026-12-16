@@ -1,0 +1,15 @@
+[submodule "ros2_ws/src/VINS-Fusion-ROS2"]
+	path = ros2_ws/src/VINS-Fusion-ROS2
+	url = https://github.com/luckybisht21/VINS-Fusion-ROS2.git
+	branch = lucky/minor-project
+[submodule "ros2_ws/src/FAST_LIO_ROS2"]
+	path = ros2_ws/src/FAST_LIO_ROS2
+	url = https://github.com/luckybisht21/FAST_LIO_ROS2.git
+	branch = lucky/minor-project
+[submodule "ros2_ws/src/unitree-go2-gazebo-ros2"]
+	path = ros2_ws/src/unitree-go2-gazebo-ros2
+	url = https://github.com/luckybisht21/unitree-go2-gazebo-ros2.git
+	branch = lucky/minor-project
+[submodule "ros2_ws/src/go2"]
+	path = ros2_ws/src/go2
+	url = https://github.com/abizovnuralem/go2_ros2_sdk.git
